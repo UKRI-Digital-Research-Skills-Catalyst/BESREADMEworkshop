@@ -37,7 +37,7 @@ support each other and take part at a level that is comfortable for you.
 
 ## Learning objectives
 
-Participants will learn how to:
+Participants will be able to:
 
 -   Explain why a README matters for reproducibility, collaboration and reuse.
 -   Recognise the features of strong READMEs and the common pitfalls of weak

@@ -1,66 +1,73 @@
-# This CITATION.cff file was generated with cffinit.
-# Visit https://bit.ly/cffinit to generate yours today!
-
 cff-version: 1.2.0
 title: >-
-  Reproducible reports with Quarto. A UKRI Digital Research
-  Skills Catalyst workshop (Funded by UKRI/ST/B000299/1)
+  Writing clear README files for research data and code. A
+  workshop for ecological and environmental research (Funded
+  by UKRI/ST/B000299/1)
 message: >-
   If you use or reuse this training material, please cite
   it! Thank you
-type: Training materials
+type: dataset
 authors:
-  - given-names: Emma
-    family-names: Rand
-    email: emma.rand@york.ac.uk
-    affiliation: University of York
-    orcid: 'https://orcid.org/0000-0002-1358-8275'
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.18848356'
-    description: >-
-      UKRI-Digital-Research-Skills-Catalyst/quarto-intro:
-      v0.1.0-alpha
-      https://ukri-digital-research-skills-catalyst.github.io/quarto-intro/
+  - given-names: Pasky
+    family-names: Miranda
+    affiliation: UKRI Digital Research Skills Catalyst
+    orcid: 'https://orcid.org/0000-0001-5337-6325'
+    # optional: add email
+  - given-names: Natalie
+    family-names: Cooper
+    affiliation: Natural History Museum, London
+    orcid: 'https://orcid.org/0000-0003-4919-8655'
+    # optional: add email
 repository-code: >-
-  https://github.com/UKRI-Digital-Research-Skills-Catalyst/quarto-intro
+  https://github.com/UKRI-Digital-Research-Skills-Catalyst/BESREADMEworkshop
 url: >-
-  https://ukri-digital-research-skills-catalyst.github.io/quarto-intro/
-repository: 'https://zenodo.org/records/18848356'
+  https://ukri-digital-research-skills-catalyst.github.io/BESREADMEworkshop/
+# TODO: add after the first release is archived on Zenodo
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
 abstract: >-
-  Materials for a two-hour on-line workshop that introduces
-  you to Quarto, a scientific and technical publishing
-  system designed to facilitate reproducible working
-  practices by allowing you to integrate code, results, and
-  narrative text in a single document. Quarto supports
-  multiple programming languages, including R, Python,
-  Julia, and Observable JavaScript.
-
-
-  The workshop is taught using R and RStudio, but the
-  concepts are applicable to other programming languages
-  supported by Quarto. Some familiarity with the layout of
-  RStudio and beginner level knowledge of R is assumed.
-
-
-  By the end of this workshop, participants will be able to
-  transform raw data into a professional, polished report
-  (HTML, Word, or PDF) where the text and analysis remain in
-  sync. We will use the Gapminder data on global development
-  to demonstrate how to produce a reproducible country
-  profile report that analyses the relationship between
-  wealth (GDP per capita) and health (Life Expectancy) over
-  the last 50 years.
+  Materials for a hands-on workshop on writing README files
+  for ecological and environmental data and code. Participants
+  learn what a README is, which repository types need one, and
+  what to include, using the British Ecological Society Data
+  Management guide for data READMEs and Cornell Data Services
+  guidance for code READMEs. They compare a real data README
+  and a real code README against the checklists, then draft a
+  README for a case study folder, noting any gaps and the
+  questions they would need to ask.
 keywords:
-  - R programming
-  - RStudio
+  - README
+  - documentation
+  - metadata
+  - research data management
   - reproducibility
-  - automated reporting
-  - scientific publishing
-  - code
-  - Observable
-  - data analysis
+  - ecology
+  - open science
+  - training materials
 license: CC-BY-NC-SA-4.0
-commit: e491d09
-version: v0.1.0-alpha
-date-released: '2026-03-03'
+references:
+  - type: report
+    title: Data Management
+    authors:
+      - name: British Ecological Society
+    editors:
+      - family-names: Cooper
+        given-names: Natalie
+      - family-names: Barber
+        given-names: Robert A.
+    year: 2026
+    url: 'https://assets.britishecologicalsociety.org/2026/09/21103535/BES-Data-management-guide-2026.pdf'
+    license: CC-BY-4.0
+  - type: generic
+    title: Writing READMEs for Research Code & Software
+    authors:
+      - name: Cornell Data Services
+    url: 'https://data.research.cornell.edu/data-management/sharing/writing-readmes-for-research-code-software/'
+    license: CC-BY-4.0
+  - type: generic
+    title: Writing READMEs for Research Data
+    authors:
+      - name: Cornell Data Services
+    url: 'https://data.research.cornell.edu/data-management/sharing/readme/'
+    license: CC-BY-4.0

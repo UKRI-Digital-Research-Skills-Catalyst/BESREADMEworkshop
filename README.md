@@ -24,14 +24,12 @@ Researchers, research support staff, and students in academia or industry who cr
 
 ## Learning objectives
 
-Participants will learn how to:
+Participants will be able to:
 
-- Construct a clear and well-structured README file that effectively describes a project’s purpose, contents, and usage
-- Use Markdown syntax to format README documents, including headings, lists, links, and emphasis
-- Communicate key information about data, code, and project structure in a consistent and accessible way
-- Include essential documentation elements such as setup instructions, file structure, and usage guidance
-- Apply good practice principles for clarity, completeness, and reproducibility in project documentation
-- Adapt README content for different contexts such as GitHub repositories and shared research folders
+-   Explain why a README matters for reproducibility, collaboration and reuse.
+-   Recognise the features of strong READMEs and the common pitfalls of weak ones.
+-   Plan, write and check a README for a dataset, using a list of recommended content.
+-   Describe what a README for code needs, including installation, usage, licence and contact details.
 
 ---
 
