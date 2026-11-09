@@ -224,7 +224,8 @@ If you would like feedback on a README of your own, you can share it with a neig
 
 # Can AI help me?
 
-AI tools such as ChatGPT or Claude have strong use-case potential to help you with creating READMEs. It is possible to generate a serviceable README by pasting in your repo and a README checklist into a LLM chat bot and asking it to generate your README according to the checklist. 
+AI tools such as ChatGPT or Claude have strong use-case potential to help you with creating READMEs. It is possible to generate a serviceable README by pasting in your repo and a README checklist into a LLM chat bot and asking it to generate your README according to the checklist.
+
 You may have to fill in data that it cannot infer but this approach can potentially save you some legwork. You could also use AI to check your manually written README against the checklists, quickly identifying gaps.
 
 As with all responsible use of AI be sure to manually verify the outputs yourself, never assume the LLM is correct!
