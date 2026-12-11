@@ -48,7 +48,7 @@ The data checklist follows the British Ecological Society (BES) Data Management 
 
 - The BES Data Management guide is available both online (see below) and as a physical booklet (while stocks last, to get your copy head to the BES stand in the exhibition hall!)
 
-[![The BES Data Management guide is available both online and as a physical booklet](images/BES-Data-management-guide.jpg)](https://assets.britishecologicalsociety.org/2026/09/21103535/BES-Data-management-guide-2026.pdf#page=29)
+[![The BES Data Management guide is available both online and as a physical booklet](images/BES-Data-management-guide.jpg){width=200}](https://assets.britishecologicalsociety.org/2026/09/21103535/BES-Data-management-guide-2026.pdf#page=29)
 
 [^2]: Cooper, N. and Barber, R.A. (eds) (2026). British Ecological Society, *Data Management* (Better Science Guides), Box 6, "What should be in a good README?" Licensed under CC BY 4.0.
 
